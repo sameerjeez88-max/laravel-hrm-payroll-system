@@ -1,5 +1,7 @@
 # Laravel HRM Payroll System
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_Now-7c3aed?style=for-the-badge)](https://raw.githack.com/sameerjeez88-max/laravel-hrm-payroll-system/main/demo/index.html)
+
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Experience](https://img.shields.io/badge/Experience-22%2B_Years-orange?style=for-the-badge)
 ![Projects](https://img.shields.io/badge/Projects-250%2B-blue?style=for-the-badge)
